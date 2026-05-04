@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "abarkhodro",
+    "package_name": "com.abarkhodrokavir.app",
+    "sha256_cert_fingerprints":
+    ["C2:B9:43:16:7D:FF:05:01:DD:4A:73:49:22:64:44:89:BB:76:12:4E:41:A6:38:64:85:A7:AC:05:F9:1F:CF:10"]
+  }
+}]

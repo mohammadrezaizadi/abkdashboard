@@ -1,0 +1,30 @@
+import type {UserVerificationStatusEnums} from "~/enums/user_verification_status_enums";
+import type {UserChangePasswordStatusEnums} from "~/enums/user_change_password_status_enums";
+import {UserLabelEnums} from "~/enums/user_label_enums";
+
+export type User = {
+    id?: string;
+    mobile?: string;
+    username?: string;
+    first_name?: string;
+    last_name?: string;
+    avatar?: string;
+    image_id?: string;
+    national_code?: string;
+    birth_date?: string;
+    selfie_photo?: string;
+    selfie_video?: string;
+    shahkar_inquiry?: string;
+    civil_registry_inquiry?: string;
+    admin_verification?: UserVerificationStatusEnums;
+    ai_verification?: UserVerificationStatusEnums;
+    father_name?: string;
+    signature?: string;
+    change_password_request_status?: UserChangePasswordStatusEnums;
+    shahkar_inquiry_status?: boolean | null;
+    civil_registry_inquiry_status?: boolean | null;
+    created_at?: string;
+    updated_at?: string;
+    fcm_token?: string;
+    label?: UserLabelEnums;
+};

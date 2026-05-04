@@ -1,0 +1,21 @@
+export type AppSettings = {
+    id: string;
+    build_number?: string;
+    cafebazaar_download_url?: string;
+    direct_download_url?: string;
+    myket_download_url?: string;
+    abk_channel_bio?: string;
+    abk_channel_telegram_link?: string;
+    abk_channel_avatar?: string;
+    abk_member_count?: string;
+    update_description?: string;
+    contact_us?: string;
+    contract_price_without_tracking_code?: number;
+    contract_price_with_tracking_code?: number;
+    contract_without_tc_active?: boolean;
+    contract_with_tc_active?: boolean;
+    inquiry_conditions_amount?: number;
+    inquiry_insurance_amount?: number;
+    inquiry_civil_amount?: number;
+    inquiry_infractions_amount?: number;
+};

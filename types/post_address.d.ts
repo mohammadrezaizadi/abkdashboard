@@ -1,0 +1,27 @@
+export type PostAddress = {
+    id?: string;
+    response_code?: string;
+    track_id?: string;
+    postal_code?: string;
+    street?: string;
+    locality_name?: string;
+    province?: string;
+    building_name?: string;
+    description?: string;
+    floor?: string;
+    house_number?: number;
+    locality_code?: number;
+    locality_type?: string;
+    side_floor?: string;
+    street2?: string;
+    sub_locality?: string;
+    town_ship?: string;
+    village?: string;
+    zone?: string;
+    status?: string;
+    contract_id?: string;
+    created_at?: string;
+    updated_at?: string;
+    user_id?: string;
+    national_code?: string;
+};
